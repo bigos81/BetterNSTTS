@@ -157,4 +157,6 @@ BetterNSTTS.BNSTTS_SOUNDS =  {
 	["debuffs"] = true,
 	["defensive"] = true,
 	["mind"] = true,
+	["bubble"] = true,
+	["moon"] = true,
 }
