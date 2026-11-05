@@ -159,4 +159,7 @@ BetterNSTTS.BNSTTS_SOUNDS =  {
 	["mind"] = true,
 	["bubble"] = true,
 	["moon"] = true,
+	["egg"] = true,
+	["pick"] = true,
+	["up"] = true,
 }
